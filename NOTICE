@@ -1,0 +1,16 @@
+Training a Language Model in Limited Time on Distributed Trainium2 Chips
+Copyright 2026 Chengpo Yan and Runxiong Wu.
+
+This product includes software derived from the AWS Trainium Frontier
+Competition starter kit, Copyright Amazon.com, Inc. or its affiliates.
+All Rights Reserved. Licensed under the Apache License, Version 2.0.
+
+This product includes software derived from the AWS NKI Library (nkilib),
+Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
+Licensed under the Apache License, Version 2.0.
+
+Parts of the model follow nanochat (https://github.com/karpathy/nanochat,
+MIT License) and modded-nanogpt (https://github.com/KellerJordan/modded-nanogpt,
+MIT License).
+
+The license texts of these components are in THIRD_PARTY_NOTICES/.

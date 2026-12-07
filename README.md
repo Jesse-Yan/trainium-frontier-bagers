@@ -3,12 +3,12 @@
 Code for our solution to the AWS Trainium Frontier Competition (team Bagers). The model is trained from scratch in
 four hours on one trn2.48xlarge instance with 16 Trainium2 chips.
 
-- Paper: link to be added.
+- Paper: [Training a Language Model in Limited Time on Distributed Trainium2 Chips](paper/Bagers_TrainiumFrontier_TechReport.pdf),
+  technical report, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - Final submission: `sub-457b55a9`, with a val_bpb of 0.67785, a CORE of 0.38056 and a composite score of 0.0098 on
   the final leaderboard.
 - Seed variation: five official runs of the final recipe with different seeds had a mean val_bpb of 0.67901 and a
   mean CORE of 0.37492, with standard deviations of 0.0017 and 0.0039. The final submission is the run with seed 52.
-- Weights: to be released.
 
 ## Contents
 
@@ -16,6 +16,7 @@ four hours on one trn2.48xlarge instance with 16 Trainium2 chips.
 |---|---|
 | `train.py` | Training code, including the NKI kernels. |
 | `inference.py` | Inference wrapper used for the CORE evaluation. |
+| `paper/` | The technical report (PDF). |
 | `LICENSE`, `NOTICE` | Apache License 2.0 and third-party attributions. |
 | `THIRD_PARTY_NOTICES/` | License texts of the starter kit, nkilib, nanochat and modded-nanogpt. |
 
@@ -75,6 +76,7 @@ does not use. Evaluation uses standard PyTorch operations.
 
 ## License
 
-Apache License 2.0. See `LICENSE`, `NOTICE` and `THIRD_PARTY_NOTICES/`.
+Apache License 2.0. See `LICENSE`, `NOTICE` and `THIRD_PARTY_NOTICES/`. The technical report in `paper/` is licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 Compute for this work was provided by AWS through the AWS Trainium Frontier Competition.

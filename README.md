@@ -20,11 +20,8 @@ four hours on one trn2.48xlarge instance with 16 Trainium2 chips.
 | `LICENSE`, `NOTICE` | Apache License 2.0 and third-party attributions. |
 | `THIRD_PARTY_NOTICES/` | License texts of the starter kit, nkilib, nanochat and modded-nanogpt. |
 
-`train.py` and `inference.py` are the files of the scored submission with comments and docstrings removed and license
-notices added. Their Python syntax trees are otherwise identical to the scored files (md5
-`942c66252e51a83d2ad9839ae817b58a` and `33e151150f3d2fba696c8cb78c4105ab`; sha256
-`a7a15b47c34b69ee67a98396a1a07cf2b435d20777288f4ce1ee60bef43673ab` and
-`58d5a3edea4365b11854c58055bd94b80336dc7cf0c72f23a09d4f47ff625d7a`).
+`train.py` and `inference.py` are the scored files of the final submission, with comments and docstrings removed and
+license notices added.
 
 ## Model in brief
 
